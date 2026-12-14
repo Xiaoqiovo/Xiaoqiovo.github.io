@@ -34,6 +34,7 @@ I’m very willing to participate in academic discussions and collaborations, so
 
 # 🔥 News
 
+- *2026.11*: &nbsp;🎉🎉 One paper was accepted by **AAAI 2027**!
 - *2026.09*: &nbsp;🎉🎉 One paper was accepted by **NeurIPS 2026**!
 - *2026.03*: &nbsp;🎉🎉 One paper was accepted by **npj Health Systems**!
 - *2026.02*: &nbsp;🎉🎉 Three papers (MCDRL, *$F^{2}$-Assist, ReGenHOI) were accepted by **CVPR 2026**!
